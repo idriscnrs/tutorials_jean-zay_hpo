@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environnements virtuels
+.env
+.venv/
+env/
+venv/
+
+# Fichiers temporaires
+*.tmp
+*.swp
+*.bak
+
+# IDE / éditeurs
+.vscode/
+.idea/
+
+# Systèmes d'exploitation
+.DS_Store
+Thumbs.db
+
+# Dossiers de runs / sorties modèles
+CIFAR10-RESNET4_*/
